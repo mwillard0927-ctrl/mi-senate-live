@@ -1,15 +1,15 @@
 {
- "checked": "2026-11-30T15:24:51.358258+00:00",
+ "checked": "2026-11-30T23:08:47.803969+00:00",
  "source": "NBC News",
- "sourceUpdated": "Nov. 25, 5:07 PM ET",
+ "sourceUpdated": "4:54 PM ET",
  "title": null,
- "percentIn": "99%",
+ "percentIn": "100%",
  "candidates": [
   {
    "name": "Christina Hines",
    "last": "Hines",
    "party": "dem",
-   "votes": 188078,
+   "votes": 188207,
    "pct": 52.4,
    "winner": true,
    "call": "P"
@@ -18,7 +18,7 @@
    "name": "Michael Bouchard",
    "last": "Bouchard",
    "party": "gop",
-   "votes": 162347,
+   "votes": 162380,
    "pct": 45.3,
    "winner": false,
    "call": ""
@@ -27,7 +27,7 @@
    "name": "Andrea Kirby",
    "last": "Kirby",
    "party": "other",
-   "votes": 3978,
+   "votes": 3984,
    "pct": 1.1,
    "winner": false,
    "call": ""
@@ -36,7 +36,7 @@
    "name": "Mike Saliba",
    "last": "Saliba",
    "party": "lib",
-   "votes": 3088,
+   "votes": 3089,
    "pct": 0.9,
    "winner": false,
    "call": ""
@@ -45,7 +45,7 @@
    "name": "Kwabena Nkromo",
    "last": "Nkromo",
    "party": "other",
-   "votes": 1174,
+   "votes": 1175,
    "pct": 0.3,
    "winner": false,
    "call": ""
